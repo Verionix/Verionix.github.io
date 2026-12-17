@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Модальное окно dialog</title>
+  <style>
+    /* Базовые стили для красоты */
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    /* Стили для затемнения фона (backdrop) */
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.548);
+      backdrop-filter: blur(4px);
+    }
+
+    /* Стили самого окна */
+    dialog {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      min-width: 300px;
+    }
+
+    button {
+      cursor: pointer;
+      padding: 8px 16px;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  
+
+  <button id="openButton">О критерии Манна-Уитни</button>
+
+  <dialog id="M" aria-labelledby="dialogTitle">
+
+    <h3 id="D">В каких случаях используется критерий Манна-Уитни</h3>
+    <p>
+      При проведении сложных статистических исследований возникает необходимость проверки статистической гипотезы об отсутствии
+      значимых различий между типичными уровнями (центральными тенденциями) анализируемых выборок. При этом анализируемые выборки имеют
+      малый объём (меньше 30) и не представляется возможным обосновать их согласованность с нормальным распределением. 
+      Это делает невозможным применение параметрического t-критерия (критерия Стъюдента) для сравнения выборочных средних значений. 
+      В результате возникает необходимость применения непараметрического критерия Манна-Уитни.
+    </p>
+
+    <form method="dialog">
+      <button value="ok">OK</button>
+      <button value="cancel">Отмена</button>
+    </form>
+  </dialog>
+  <script>
+    const dialog_1 = document.getElementById("M");
+    const button_1 = document.getElementById("openButton"); 
+    button_1.addEventListener('click', () => {dialog_1.showModal()});
+  </script>
+</body>
+</html>
