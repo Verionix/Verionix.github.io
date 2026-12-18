@@ -67,6 +67,8 @@
     button_1.addEventListener('click', () => {dialog_1.showModal()});
   </script>
   <py-script>
+    #Pyodide
+    await pyodide. micropip.install("matplotlib")
     from itertools import combinations
     import matplotlib.pyplot as plt
     n= int(input("Введите объём выборки: ")) # объём выборки
