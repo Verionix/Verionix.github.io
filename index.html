@@ -64,8 +64,8 @@
     button_1.addEventListener('click', () => {dialog_1.showModal()});
   </script>
   <py-script
-    #Micropip
-    await micropip.install("matplotlib");
+    #Pyodide
+    await pyodide.loadPackage("matplotlib");
     src="combination.py">
   </py-script>  
 </body>
