@@ -7,7 +7,12 @@
   <title>Критерий Манна-Уитни</title>
   <link rel="stylesheet" href="https://pyscript.net/alpha/pyscript.css" />
   <script defer src="https://pyscript.net/alpha/pyscript.js"></script>
-
+  <py-env>
+    <-matplotlib
+    -paths:
+      -/combination.py
+      -/test.py>
+  </py-env>
  
   
   <style>
@@ -40,12 +45,8 @@
   </style>
 </head>
 <body>
-  <py-env>
-    -matplotlib
-    -paths:
-      -/combination.py
-      -/test.py
-  </py-env>
+  
+  
   
 
   <button id="openButton">О критерии Манна-Уитни</button>
