@@ -5,7 +5,7 @@
   <meta name = "viewport"
     content = "width=device-width, user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
   <py-env>
-        -pandas
+        -matplotlib.pyplot
   </py-env>
   <title>Критерий Манна-Уитни</title>
   <link rel="stylesheet" href="https://pyscript.net/alpha/pyscript.css" />
@@ -71,6 +71,7 @@
     button_1.addEventListener('click', () => {dialog_1.showModal()});
   </script>
   <py-script>
+    import matplotlib.pyplot as plt
     from test import graphic
     <input type="number" name="a" id="parametr_1">
     <input type="number" name="b" id="parametr_2">
