@@ -1,7 +1,4 @@
-import matplotlib.pyplot as plt
-def graphic(y,x,a,b):
-    plt.title("График")
-    plt.xlabel("x")
-    plt.ylabel("y")
-    plt.plot(x,y)
-    plt.show()
+import random
+def random_number():
+    a = random.randint(0,10)
+    return a
