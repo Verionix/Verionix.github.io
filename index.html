@@ -34,17 +34,19 @@
       margin-right: 8px;
     }
   </style>
+ 
+  
+</head>
+  
+<body>
+  
   <py-config>
     packages = ["random"]
     [[fetch]]
     files = ["__init__.py", "test.py"]
-    from = "main"
-    to_folder = "main"
+    
+    
   </py-config>
-  
-</head>
-<body>
-  
   
   
 
@@ -72,7 +74,7 @@
     button_1.addEventListener('click', () => {dialog_1.showModal()});
   </script>
   <script type="py">
-    from main.test import random_number
+    from test import random_number
     from pyscript import display
     import random
     display("your number:", random_number())
