@@ -4,10 +4,9 @@
   <meta charset="UTF-8">
   <meta name = "viewport"
     content = "width=device-width, user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+  <title>Критерий Манна-Уитни</title>
   <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
   <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
- 
-  <title>Критерий Манна-Уитни</title>
   <style>
     /* Базовые стили для красоты */
     body {
@@ -36,10 +35,7 @@
       margin-right: 8px;
     }
   </style>
-  <py-env>
-    -paths:
-      -/test.py
-  </py-env>
+  
 </head>
 <body>
   
@@ -70,8 +66,8 @@
     button_1.addEventListener('click', () => {dialog_1.showModal()});
   </script>
   <script type="py">
-    from test import random_number
-    pyscript.write(random_number())
+    #Pyodide
+    import random
 
   </script>  
 </body>
