@@ -1,1 +1,20 @@
+<!DOCTYPE html!>
+<html>
+  <head>
+    <link rel="stylesheet" href="https://pyscript.net/alpha/pyscript.css" />
+    <script defer src="https://pyscript.net/alpha/pyscript.js"></script>
+    <title>Проверка PyScript</title>
+    <py-env>
+      -paths:
+        -test.py
+    </py-env>
+  </head>
+  <body>
+    <py-script>
+      from test import random_number
+      pyscript.write("your number:", random_number())
+      
+    </py-script>
+  </body>
 
+</html>
