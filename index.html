@@ -34,6 +34,9 @@
       margin-right: 8px;
     }
   </style>
+  <py-config>
+    files = ["./test.py"]
+  </py-config>
   
 </head>
 <body>
@@ -66,7 +69,8 @@
   </script>
   <script type="py">
     #Pyodide
-    import random
+    from test import random_number
+    pyscript.write("your number", random_number())
 
   </script>  
 </body>
