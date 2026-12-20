@@ -67,10 +67,11 @@
   <script type="py">
     # Pyodide
     import random
+    from pyscript import display
     def random_number():
       a = random.randint(0,10)
       return a
-    pyscript.write("your number:", random_number())
+    display("your number:", random_number())
   </script>  
 </body>
 </html>
