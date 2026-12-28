@@ -1,7 +1,9 @@
 from itertools import combinations
 import matplotlib.pyplot as plt
-n= int(input("Введите объём выборки: ")) # объём выборки
-r=int(input("Введите число элементов: ")) #число элементом в выборке 
+def inputs():
+    n= int(input("Введите объём выборки: ")) # объём выборки
+    r=int(input("Введите число элементов: ")) #число элементом в выборке
+    return n,r 
 S=list(range(1,n+1)) # числовая последовательность от 1 до n (ранги)
 A=list(combinations(S, r)) # комбинации(сочетания)
 N=len(A) #число сочетаний
