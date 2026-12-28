@@ -72,12 +72,15 @@
   <button id="openButton">О критерии Манна-Уитни</button>
   <script src = "combination.py">
     micropip.install("matplotlib")
+    from combination import inputs
+    inputs()
+    const n = document.getElementById("volume_1")
   </script>
   <p>
     <form>
     <label style="font-family:'Lucida Console', monospace; font-size: 20px; color: white; -webkit-text-stroke: 1px black;"
       for="volume_1">Введите объём первой выборки:</label>
-    <input type="number" name="volume_1">
+    <input type="number" name="volume_1" id = "volume_1">
     </form>
   </p>
   
