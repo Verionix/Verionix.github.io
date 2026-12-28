@@ -5,11 +5,13 @@ def inputs():
     r=int(input("Введите число элементов: ")) #число элементом в выборке
     return n,r
 inputs()
-S=list(range(1,n+1)) # числовая последовательность от 1 до n (ранги)
-A=list(combinations(S, r)) # комбинации(сочетания)
-N=len(A) #число сочетаний
-#print(A)
-print("Число сочетаний:", N)
+def combination (n, r):
+    S=list(range(1,n+1)) # числовая последовательность от 1 до n (ранги)
+    A=list(combinations(S, r)) # комбинации(сочетания)
+    N=len(A) #число сочетаний
+    return N
+    #print(A)
+#print("Число сочетаний:", N)
 #print(S)
 W = []
 F = []
