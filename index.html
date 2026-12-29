@@ -75,21 +75,6 @@
 </head>
   
 <body>
-  
-  <button id="openButton">О критерии Манна-Уитни</button>
-  <script src = "combination.py">
-    micropip.install("matplotlib");
-    from combination import inputs;
-    from combination import combinations;
-    inputs();
-    const n = document.getElementById("volume_1");
-    const r = document.getElementById("volume_2"); 
-    combinations();
-    const N = document.getElementById("comb_n") ;
-    
-  </script>
-
-  
   <p>
     <form>
     <label style = gates>
@@ -98,7 +83,6 @@
     <input type="number" name="volume_1" id = "volume_1">
     </form>
   </p>
-
   
   <p>
     <form>
@@ -113,19 +97,29 @@
       <input type="number" name="volume_2" id="volume_2">
     </form>
   </p>
+  
+  <button id="openButton">О критерии Манна-Уитни</button>
+  <script src = "combination.py">
+    micropip.install("matplotlib");
+    from combination import inputs;
+    from combination import combinations;
+    inputs();
+    const n = document.getElementById("volume_1");
+    const r = document.getElementById("volume_2"); 
+    combinations();
+  </script>
   <p>
-    <label style = gates>
-      Число комбинаций: 
-    </label>
-    <output type="number" name="N" id="N">
-      const N
-    </output>
+    <form>
+      <label style="
+        >
+    </form>
   </p>
+    
   
+ 
+    
+ 
   
-  
-  
-
   <dialog id="M" aria-labelledby="dialogTitle">
 
     <h3 id="D">В каких случаях используется критерий Манна-Уитни</h3>
