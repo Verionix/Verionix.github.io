@@ -27,8 +27,11 @@
     }
       
     body {
-      font-family: Arial, sans-serif;
-      padding: 20px;
+      font-family:'Lucida Console', monospace;
+      /*padding: 20px;*/
+      font-size: 20px;
+      color: white;
+      -webkit-text-stroke: 1px black;
       background-image: url("background_1.jpg");
       background-size: cover;
       background-position: center;
@@ -80,11 +83,7 @@
   <main>
     <p>
     <form>
-      <label style="
-        font-family:'Lucida Console', monospace; 
-        font-size: 20px;
-        color: white;
-        -webkit-text-stroke: 1px black;">
+      <label>
         Введите объём первой выборки:
       </label>
       <input type="number" name="volume_1" id = "volume_1">
@@ -93,12 +92,7 @@
   
     <p>
       <form>
-        <label style="
-          font-family:'Lucida Console', monospace; 
-          font-size: 20px;
-          color: white;
-          -webkit-text-stroke: 1px black;"
-          for="volume_1">
+        <label for="volume_1">
           Введите число элементов в выборке:
         </label>
         <input type="number" name="volume_2" id="volume_2">
