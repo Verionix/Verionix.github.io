@@ -43,13 +43,15 @@
       
     }
     
-    
+    .combination{
+      position:absolute;
+      left: 400px
+    }
+      
       
     body {
       font-family:'Lucida Console', monospace;
       /*padding: 20px;*/
-      position: absolute;
-      margin-left:400px;
       font-size: 20px;
       color: white;
       -webkit-text-stroke: 1px black;
@@ -106,6 +108,7 @@
       const r = document.getElementById("volume_2"); 
       const N = combination(n, r)
     </script>
+    <div class="combination"> 
     <form oninput="output.value = input.value">
       <h2><label for = "n">Введите объём первой выборки:</label></h2>
       <h2><p><input type="number" id="n"></input></p></h2>
@@ -113,6 +116,7 @@
       <h2><p><input type="number" id="r"></input></p></h2>
       
     </form>
+    </div>
 
  
     
