@@ -26,12 +26,12 @@
       color: #85e6fa; 
       -webkit-text-stroke: 1px #85e6fa; 
       text-shadow: 
-        1px 1px 0px black,
-        1px 2px 0px black,
-        1px 3px 0px black,
-        1px 4px 0px black,
-        1px 5px 0px black,
-        1px 6px 0px black,
+        1px 1px 0px #1a1a1a,
+        1px 2px 0px #1a1a1a,
+        1px 3px 0px #1a1a1a,
+        1px 4px 0px #1a1a1a,
+        1px 5px 0px #1a1a1a,
+        1px 6px 0px #1a1a1a,
         1px 10px 5px rgba(16, 16, 16, 0.5),
         1px 15px 10px rgba(16, 16, 16, 0.4),
         1px 20px 30px rgba(16, 16, 16, 0.3),
@@ -109,15 +109,16 @@
       const r = document.getElementById("volume_2"); 
       const N = combination(n, r)
     </script>
-    <div class="combination"> 
-    <form oninput="output.value = input.value">
-      <h2><label for = "n">Введите объём первой выборки:</label></h2>
-      <h2><p><input type="number" id="n"></input></p></h2>
-      <h2><p><label for = "r">Введите число элементов выборки:</label></p></h2>
-      <h2><p><input type="number" id="r"></input></p></h2>
-      <h2><p><output for="n r", >
-    </form>
+    <p>
+    <div class="combination">
+      <form oninput="output.value = input.value">
+        <h2><label for = "n">Введите объём первой выборки:</label></h2>
+        <h2><p><input type="number" id="n"></input></p></h2>
+        <h2><p><label for = "r">Введите число элементов выборки:</label></p></h2>
+        <h2><p><input type="number" id="r"></input></p></h2>
+      </form>
     </div>
+    </p>
 
  
     
