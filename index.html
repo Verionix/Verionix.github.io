@@ -110,14 +110,13 @@
       const N = combination(n, r)
     </script>
     <p>
-    <div class="combination">
-      <form oninput="output.value = input.value">
-        <h2><label for = "n">Введите объём первой выборки:</label></h2>
-        <h2><p><input type="number" id="n"></input></p></h2>
-        <h2><p><label for = "r">Введите число элементов выборки:</label></p></h2>
-        <h2><p><input type="number" id="r"></input></p></h2>
-      </form>
-    </div>
+    <form action="/server.php" method="post">
+      <h2><label for = "n">Введите объём первой выборки:</label></h2>
+      <h2><p><input type="number" id="n"></input></p></h2>
+      <h2><p><label for = "r">Введите число элементов выборки:</label></p></h2>
+      <h2><p><input type="number" id="r"></input></p></h2>
+      <button type="submit">Отправить</button>
+    </form>
     </p>
 
  
